@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="AlertHandlingSuite">
+  <parameter name="browser" value="chrome"/>
+  <test name="AlertTests">
+    <classes>
+      <class name="com.example.tests.SignInTest"/>
+      <class name="com.example.tests.ForgotPasswordTest"/>
+      <class name="com.example.tests.PrivacyPolicyTest"/>
+    </classes>
+  </test>
+</suite>

@@ -1,0 +1,4 @@
+com\example\tests\BaseTest.class
+com\example\tests\SignInTest.class
+com\example\tests\ForgotPasswordTest.class
+com\example\tests\PrivacyPolicyTest.class

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [AlertHandlingSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <parameter name="browser" value="edge"/>
+  <test thread-count="5" name="AlertTests(failed)" verbose="0">
+    <classes>
+      <class name="com.example.tests.PrivacyPolicyTest">
+        <methods>
+          <include name="testPrivacyPolicyWindow"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.example.tests.PrivacyPolicyTest -->
+      <class name="com.example.tests.ForgotPasswordTest">
+        <methods>
+          <include name="testForgotPasswordAlert"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.example.tests.ForgotPasswordTest -->
+      <class name="com.example.tests.SignInTest">
+        <methods>
+          <include name="testSignInAlert"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.example.tests.SignInTest -->
+    </classes>
+  </test> <!-- AlertTests(failed) -->
+</suite> <!-- Failed suite [AlertHandlingSuite] -->
